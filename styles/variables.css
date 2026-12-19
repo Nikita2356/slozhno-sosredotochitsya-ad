@@ -1,0 +1,20 @@
+/*
+  Объявляем цветовые токены тёмной схемы (она используется по умолчанию).
+  Светлая схема переопределяет эти переменные в light.css.
+*/
+
+:root {
+  --font-main: 'IBM Plex mono', 'Courier New', monospace;
+  --bg-color: #010028;
+  --bg-image: url(../images/cover-image-dark.png);
+  --text-color: #f1eef6;
+  --heading-color: #ff0070;
+  --accent-color: #ff0070;
+  --title-color: #db00ff;
+  --title-shadow: #ff0070;
+  --decor-bg-color: #ff0070;
+  --decor-text-color: #000028;
+  --corner-color: #ff0070;
+  --button-hover-border: rgb(255 0 112 / 0.4);
+  --rec-display: flex;
+}

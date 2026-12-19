@@ -1,0 +1,37 @@
+/*
+  Оформление светлой цветовой схемы.
+  Применяется при явном выборе класса theme-light
+  и автоматически, если системная тема светлая.
+*/
+
+:root.theme-light {
+  --bg-color: #fff2fb;
+  --bg-image: url(../images/cover-image-light.png);
+  --text-color: #353430;
+  --heading-color: #353430;
+  --accent-color: #ff8ccb;
+  --title-color: #ffc2e7;
+  --title-shadow: #ff0070;
+  --decor-bg-color: #ff8ccb;
+  --decor-text-color: #353430;
+  --corner-color: #353430;
+  --button-hover-border: rgb(53 52 48 / 0.4);
+  --rec-display: none;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg-color: #fff2fb;
+    --bg-image: url(../images/cover-image-light.png);
+    --text-color: #353430;
+    --heading-color: #353430;
+    --accent-color: #ff8ccb;
+    --title-color: #ffc2e7;
+    --title-shadow: #ff0070;
+    --decor-bg-color: #ff8ccb;
+    --decor-text-color: #353430;
+    --corner-color: #353430;
+    --button-hover-border: rgb(53 52 48 / 0.4);
+    --rec-display: none;
+  }
+}
